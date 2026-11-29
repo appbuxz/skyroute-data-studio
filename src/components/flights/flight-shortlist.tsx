@@ -362,7 +362,7 @@ function ShortlistDocument({
   return (
     <article className="shortlist-document space-y-4 bg-white p-4 text-sm text-slate-900 sm:p-6">
       <header className="space-y-1">
-        <p className="shortlist-brand text-xs font-semibold tracking-widest text-slate-600">Flight Analytics</p>
+        <p className="shortlist-brand text-xs font-semibold tracking-widest text-slate-600">AviaDesk</p>
         <h2 className="text-2xl font-semibold text-slate-900">
           {params.origin} → {params.destination}
         </h2>

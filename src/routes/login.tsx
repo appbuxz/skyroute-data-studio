@@ -10,10 +10,10 @@ import { Label } from "@/components/ui/label";
 
 export const Route = createFileRoute("/login")({
   head: () => ({ meta: [
-    { title: "Sign in — Flight Analytics" },
-    { name: "description", content: "Sign in to your secure Flight Analytics workspace." },
-    { property: "og:title", content: "Sign in — Flight Analytics" },
-    { property: "og:description", content: "Sign in to your secure Flight Analytics workspace." },
+    { title: "Sign in — AviaDesk" },
+    { name: "description", content: "Sign in to your secure AviaDesk workspace." },
+    { property: "og:title", content: "Sign in — AviaDesk" },
+    { property: "og:description", content: "Sign in to your secure AviaDesk workspace." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
   ] }),
@@ -54,7 +54,7 @@ function Login() {
       <div className="mx-auto max-w-6xl"><Link to="/" className="inline-flex"><Brand /></Link></div>
       <div className="mx-auto mt-20 w-full max-w-sm">
         <h1 className="font-display text-3xl font-semibold">Sign in</h1>
-        <p className="mt-2 text-sm text-muted-foreground">Flight Analytics workspace</p>
+        <p className="mt-2 text-sm text-muted-foreground">AviaDesk workspace</p>
         <form onSubmit={submit} className="mt-8 grid gap-5">
           <div className="grid gap-2"><Label htmlFor="email">Email</Label><Input id="email" type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} disabled={pending} /></div>
           <div className="grid gap-2"><Label htmlFor="password">Password</Label><Input id="password" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} disabled={pending} /></div>

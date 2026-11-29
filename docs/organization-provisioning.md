@@ -60,7 +60,7 @@ export PGSSLMODE='verify-full'
 export PGSSLROOTCERT='/absolute/path/to/trusted/project-ca.crt'
 
 npm run provision:organization -- \
-  --name 'Flight Analytics Test Agency' \
+  --name 'AviaDesk Test Agency' \
   --owner-id '<existing-disposable-auth-user-uuid>' \
   --organization-id '<new-uuid-retained-for-all-retries>'
 ```

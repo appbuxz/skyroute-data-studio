@@ -6,7 +6,7 @@ export const Route = createFileRoute("/_authenticated/_workspace/analysis")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "Agency Analytics — Flight Analytics" },
+      { title: "Agency Analytics — AviaDesk" },
       {
         name: "description",
         content:

@@ -9,13 +9,13 @@ export const Route = createFileRoute("/")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "Flight Analytics — Flight search and agency analytics" },
+      { title: "AviaDesk — Flight search and agency analytics" },
       {
         name: "description",
         content:
           "Free flight search for travelers and advanced analytics for travel agencies. Flight Search requires an account; Check My Flight also requires organization access.",
       },
-      { property: "og:title", content: "Flight Analytics — Flight search and agency analytics" },
+      { property: "og:title", content: "AviaDesk — Flight search and agency analytics" },
       {
         property: "og:description",
         content:
@@ -76,7 +76,7 @@ function Landing() {
         </div>
       </section>
       <section id="features" className="mx-auto max-w-6xl px-4 py-20 md:px-8">
-        <h2 className="text-2xl font-semibold md:text-3xl">Two ways to use Flight Analytics</h2>
+        <h2 className="text-2xl font-semibold md:text-3xl">Two ways to use AviaDesk</h2>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <Card>
             <CardHeader>
@@ -122,7 +122,7 @@ function Landing() {
         </div>
       </section>
       <footer className="border-t py-8 text-center text-xs text-muted-foreground">
-        © 2026 Flight Analytics
+        © 2026 AviaDesk
       </footer>
     </div>
   );

@@ -7,7 +7,7 @@ export function Brand({ className, compact = false }: { className?: string; comp
       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-primary text-primary-foreground">
         <Plane className="h-4 w-4" />
       </span>
-      <span className={compact ? "md:sr-only" : undefined}>Flight Analytics</span>
+      <span className={compact ? "md:sr-only" : undefined}>AviaDesk</span>
     </span>
   );
 }

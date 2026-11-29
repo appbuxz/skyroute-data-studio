@@ -12,7 +12,7 @@ import { listMyTestBookingsServer } from "@/lib/flights/test-booking-status.func
 import { useLanguage } from "@/lib/i18n/language-context";
 
 export const Route = createFileRoute("/_authenticated/_workspace/my-test-bookings")({
-  head: () => ({ meta: [{ title: "My bookings — Flight Analytics" }] }),
+  head: () => ({ meta: [{ title: "My bookings — AviaDesk" }] }),
   component: MyTestBookings,
 });
 

@@ -11,7 +11,7 @@ import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 
 export const Route = createFileRoute("/_authenticated/_workspace/settings")({
-  head: () => ({ meta: [{ title: "Settings — Flight Analytics" }] }),
+  head: () => ({ meta: [{ title: "Settings — AviaDesk" }] }),
   component: Settings,
 });
 
@@ -28,7 +28,7 @@ function Settings() {
   const { t, language, setLanguage } = useLanguage();
   const { colorPalette, setColorPalette } = useAppearance();
   useEffect(() => {
-    document.title = `${t("Settings")} — Flight Analytics`;
+    document.title = `${t("Settings")} — AviaDesk`;
   }, [t]);
   return (
     <>
@@ -42,7 +42,7 @@ function Settings() {
             <CardTitle>{t("Appearance")}</CardTitle>
             <p className="text-sm text-muted-foreground">
               {t(
-                "Choose how Flight Analytics looks. Your choice applies immediately and is saved in this browser.",
+                "Choose how AviaDesk looks. Your choice applies immediately and is saved in this browser.",
               )}
             </p>
           </CardHeader>

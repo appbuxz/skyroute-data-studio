@@ -12,7 +12,7 @@ import { useOrganizationWorkspace } from "@/lib/organizations/workspace-context"
 
 export const Route = createFileRoute("/_authenticated/_workspace/flight-journal")({
   beforeLoad: requireAgencyWorkspace,
-  head: () => ({ meta: [{ title: "Flight journal — Flight Analytics" }] }),
+  head: () => ({ meta: [{ title: "Flight journal — AviaDesk" }] }),
   component: FlightJournal,
 });
 

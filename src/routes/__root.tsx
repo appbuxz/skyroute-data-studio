@@ -85,26 +85,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Flight Analytics" },
+      { title: "AviaDesk" },
       {
         name: "description",
-        content: "Flight analytics platform for travel agencies in Kazakhstan.",
+        content: "AviaDesk is a flight search and analytics platform for travel agencies in Kazakhstan.",
       },
-      { property: "og:title", content: "Flight Analytics" },
+      { property: "og:title", content: "AviaDesk" },
       {
         property: "og:description",
-        content: "Flight analytics platform for travel agencies in Kazakhstan.",
+        content: "AviaDesk is a flight search and analytics platform for travel agencies in Kazakhstan.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      { property: "og:site_name", content: "AviaDesk" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {

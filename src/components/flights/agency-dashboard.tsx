@@ -28,7 +28,7 @@ export function AgencyDashboard() {
   } | null>(null);
 
   useEffect(() => {
-    document.title = `${t("Dashboard")} — Flight Analytics`;
+    document.title = `${t("Dashboard")} — AviaDesk`;
   }, [t]);
   useEffect(() => {
     let current = true;

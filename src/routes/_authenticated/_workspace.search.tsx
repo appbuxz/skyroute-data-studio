@@ -63,14 +63,14 @@ import {
 export const Route = createFileRoute("/_authenticated/_workspace/search")({
   head: () => ({
     meta: [
-      { title: "Flight Search — Flight Analytics" },
+      { title: "Flight Search — AviaDesk" },
       {
         name: "description",
         content: "Search routes by origin, destination, dates, passengers and cabin class.",
       },
       {
         property: "og:title",
-        content: "Flight Search — Flight Analytics",
+        content: "Flight Search — AviaDesk",
       },
       {
         property: "og:description",
@@ -159,7 +159,7 @@ function FlightOfferOverview({ offer, roundTrip }: { offer: FlightOffer; roundTr
 function SearchPage() {
   const { t } = useLanguage();
   useEffect(() => {
-    document.title = `${t("Flight Search")} — Flight Analytics`;
+    document.title = `${t("Flight Search")} — AviaDesk`;
   }, [t]);
   const workspace = useOrganizationWorkspace();
   const { selectedOrganizationId } = workspace;

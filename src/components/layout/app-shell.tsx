@@ -238,14 +238,16 @@ export function AppShell({ children }: { children: ReactNode }) {
           >
             <Link
               to="/search"
-              aria-label="Flight Analytics"
+              aria-label="AviaDesk"
               className={cn(
                 "flex min-w-0 items-center gap-2 px-3 font-semibold tracking-tight text-sidebar-foreground",
                 collapsed && "md:px-0",
               )}
             >
-              <span aria-hidden="true" className="grid size-[30px] shrink-0 place-items-center rounded-md bg-primary text-xs font-bold text-primary-foreground">FA</span>
-              <span className={collapsed ? "md:sr-only" : undefined}>Flight Analytics</span>
+              <span aria-hidden="true" className="grid size-[30px] shrink-0 place-items-center rounded-md bg-primary text-primary-foreground">
+                <Plane className="size-4" />
+              </span>
+              <span className={collapsed ? "md:sr-only" : undefined}>AviaDesk</span>
             </Link>
             <Button
               type="button"

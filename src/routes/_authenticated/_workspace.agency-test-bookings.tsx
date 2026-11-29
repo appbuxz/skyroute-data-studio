@@ -11,7 +11,7 @@ import { useOrganizationWorkspace } from "@/lib/organizations/workspace-context"
 
 export const Route = createFileRoute("/_authenticated/_workspace/agency-test-bookings")({
   beforeLoad: requireAgencyWorkspace,
-  head: () => ({ meta: [{ title: "Agency bookings — Flight Analytics" }] }),
+  head: () => ({ meta: [{ title: "Agency bookings — AviaDesk" }] }),
   component: AgencyTestBookings,
 });
 

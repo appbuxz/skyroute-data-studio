@@ -476,10 +476,10 @@ export const messages: Record<string, readonly [string, string]> = {
   Appearance: ["Внешний вид", "Сыртқы көрініс"],
   "Color palette": ["Цветовая палитра", "Түс палитрасы"],
   "Original colors": ["Исходные цвета", "Бастапқы түстер"],
-  "Choose how Flight Analytics looks. Your choice applies immediately and is saved in this browser.":
+  "Choose how AviaDesk looks. Your choice applies immediately and is saved in this browser.":
     [
-      "Выберите оформление Flight Analytics. Изменения применяются сразу и сохраняются в этом браузере.",
-      "Flight Analytics көрінісін таңдаңыз. Таңдау бірден қолданылып, осы браузерде сақталады.",
+      "Выберите оформление AviaDesk. Изменения применяются сразу и сохраняются в этом браузере.",
+      "AviaDesk көрінісін таңдаңыз. Таңдау бірден қолданылып, осы браузерде сақталады.",
     ],
   Style: ["Стиль", "Стиль"],
   Mode: ["Режим", "Режим"],
